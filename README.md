@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Akriti 👋
 
-<!--
-**akriti2007/akriti2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE (AI & ML) Student
 
-Here are some ideas to get you started:
+I'm currently learning Python and exploring software development and AI/ML.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+
+- Python
+- C
+- C++
+- Java
+- Object-Oriented Programming
+- Data Structures & Algorithms — Basic
+
+### 🚀 Projects
+
+- 🐍💧Snake Water Gun Game — Python
+- 🎯 Guess the Number Game — Python
+- 🤖 Jarvis — Currently working on
+- 💬 AI Auto-Reply Chatbot — Currently working on
+
+### 🌱 Currently Learning
+
+- Python
+- Problem Solving
+- AI/ML
+- Software Development
+- DSA
+
+### 🎓 Education
+
+**B.Tech — Computer Science & Engineering (AI & ML)**  
+IILM University, Greater Noida
+
+CGPA: **8.83/10** (1st Year)
+
+### 📫 Connect With Me
+
+[LinkedIn] (www.linkedin.com/in/akriti-agarwal-b22544365)
